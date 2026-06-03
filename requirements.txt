@@ -1,0 +1,15 @@
+google-cloud-storage
+google-generativeai
+sqlalchemy
+pgvector
+psycopg2-binary
+streamlit
+ragas
+pytest
+pytest-cov
+python-dotenv
+pypdf
+scikit-learn
+tiktoken
+datasets
+langchain-google-genai
